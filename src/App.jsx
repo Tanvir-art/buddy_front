@@ -19,7 +19,7 @@ function GuestRoute({ children }) {
 function App() {
   return (
     <Routes>
-      <Route path="/" element={<Navigate to="/feed" replace />} />
+      <Route path="/" element={<ProtectedRoute><Feed /></ProtectedRoute>} />
       <Route path="/registration" element={<GuestRoute><Registration /></GuestRoute>} />
       <Route path="/login" element={<GuestRoute><Login /></GuestRoute>} />
       <Route path="/feed" element={<ProtectedRoute><Feed /></ProtectedRoute>} />
